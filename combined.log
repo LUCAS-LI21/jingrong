@@ -1,0 +1,14 @@
+{"level":"info","message":"Initializing Mock Due Diligence System...","timestamp":"2026-05-07 23:19:09"}
+{"level":"info","message":"Mock VectorStore initialized","timestamp":"2026-05-07 23:19:09"}
+{"level":"info","message":"Mock Due Diligence System initialized successfully","timestamp":"2026-05-07 23:19:09"}
+{"level":"info","message":"Starting due diligence task: DD-2024-DEMO","timestamp":"2026-05-07 23:19:09"}
+{"level":"info","message":"Mock Document Parsing...","timestamp":"2026-05-07 23:19:09"}
+{"level":"info","message":"Mock upserted 5 vectors","timestamp":"2026-05-07 23:19:09"}
+{"level":"info","message":"Mock upserted 5 vectors","timestamp":"2026-05-07 23:19:09"}
+{"level":"info","message":"Mock upserted 5 vectors","timestamp":"2026-05-07 23:19:09"}
+{"level":"info","message":"Mock upserted 5 vectors","timestamp":"2026-05-07 23:19:09"}
+{"level":"info","message":"Mock Document Parsing completed","timestamp":"2026-05-07 23:19:09"}
+{"level":"info","message":"Mock Legal Analysis...","timestamp":"2026-05-07 23:19:09"}
+{"level":"info","message":"Mock Financial Analysis...","timestamp":"2026-05-07 23:19:09"}
+{"level":"info","message":"Mock Report Generation...","timestamp":"2026-05-07 23:19:09"}
+{"level":"info","message":"Due diligence task completed: DD-2024-DEMO","timestamp":"2026-05-07 23:19:09"}
